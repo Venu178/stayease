@@ -1,4 +1,9 @@
-# StayEase 🏨
+## 🌐 Live Demo
+
+[Visit StayEase Website](https://venu178.github.io/stayease/)
+
+Hosted on GitHub Pages.
+# StayEase 
 
 StayEase is a responsive hotel booking platform built with React and Vite. Explore destinations, compare hotels, select rooms, and complete simulated reservations.
 
